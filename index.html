@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Library Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Mini Library Manager</h1>
+</header>
+
+<main>
+
+<section class="add-book">
+
+<h2>Add New Book</h2>
+
+<input type="number" id="bookId" placeholder="Book ID">
+
+<input type="text" id="title" placeholder="Book Title">
+
+<input type="text" id="author" placeholder="Author">
+
+<button>Add Book</button>
+
+</section>
+
+<section class="library">
+
+<h2>Library Books</h2>
+
+<table>
+
+<thead>
+
+<tr>
+<th>ID</th>
+<th>Title</th>
+<th>Author</th>
+<th>Status</th>
+</tr>
+
+</thead>
+
+<tbody id="book-list">
+
+</tbody>
+
+</table>
+
+</section>
+
+<section class="summary">
+
+<h2>Library Summary</h2>
+
+<p>Total Books: <span id="totalBooks">0</span></p>
+
+<p>Available Books: <span id="availableBooks">0</span></p>
+
+<p>Borrowed Books: <span id="borrowedBooks">0</span></p>
+
+</section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
